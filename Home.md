@@ -43,7 +43,7 @@ There are different tools and SDKs that can be used for the generation of certif
 
 `openssl req -x509 -new -nodes -key CANAME.key -sha256 -days 3650 -out CANAME.crt`
     
-this command will prompt different domain-specific details, which will be part of the certificate properties. Now this CA certificate can be installed in all the client devices . 
+this command will prompt different domain-specific details, which will be part of the certificate properties. Now this CA certificate can be installed in all the client devices . [How-to-Install-CA-Certificate-in-Client-PC](https://github.com/ExtrieveTechnologies/SSLCertificateSample/wiki/How-to-Install-CA-Certificate-in-Client-PC)
 
 **Creating a CA Signed Certificate**
 
