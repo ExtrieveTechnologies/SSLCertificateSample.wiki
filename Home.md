@@ -1,3 +1,5 @@
+# How to create and use a self signed certificate for a local area network
+
 As part of security guidelines, it is mandatory to use https certificates for every server and web application, even if they are not exposed over the internet. It is expensive to buy certificates from an external CA. In this article, we'll talk about the SSL Certificate Request, how to use it, and other ways to make a self-signed certificate.
 
 **Possible Options**
